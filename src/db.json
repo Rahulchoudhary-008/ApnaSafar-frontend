@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "id": "booking",
+      "title": "Booking Help",
+      "questions": [
+        "How do I book a bus ticket?",
+        "Can I modify my booking?",
+        "How to view my ticket?"
+      ]
+    },
+    {
+      "id": "cancellation",
+      "title": "Cancellations",
+      "questions": [
+        "What's the cancellation policy?",
+        "How do I cancel my ticket?",
+        "When will I get my refund?"
+      ]
+    },
+    {
+      "id": "payment",
+      "title": "Payments",
+      "questions": [
+        "Payment failed but amount deducted",
+        "Accepted payment methods",
+        "Coupon code issues"
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel Info",
+      "questions": [
+        "Boarding point locations",
+        "Luggage allowance",
+        "Onboard amenities"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "How early should I arrive at the boarding point?",
+      "answer": "We recommend arriving at least 30 minutes before departure. For overnight buses, arrive 45 minutes early."
+    },
+    {
+      "id": 2,
+      "question": "Can I change my boarding point after booking?",
+      "answer": "Yes, you can modify your boarding point up to 4 hours before departure through the 'Manage Booking' section."
+    },
+    {
+      "id": 3,
+      "question": "What safety measures are in place?",
+      "answer": "All our buses are regularly sanitized, drivers are temperature-checked, and masks are mandatory throughout the journey."
+    }
+  ]
+}
